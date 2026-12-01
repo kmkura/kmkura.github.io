@@ -1,0 +1,93 @@
+---
+title: "Kabiru Maitama Kura, Ph.D."
+subtitle: "Associate Professor of Human Resource Management · Bahrain Polytechnic"
+about:
+  template: trestles
+  image: profile.jpg
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:kmkura@gmail.com
+    - icon: mortarboard-fill
+      text: Scholar
+      href: "https://scholar.google.com/citations?user=fqQj-c8AAAAJ&hl=en"
+    # No Bootstrap glyph for ORCID — styles.css draws the real mark via ::before.
+    - text: ORCID
+      href: https://orcid.org/0000-0001-7863-2604
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Kabiru-Kura
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/km-kura/
+    - icon: youtube
+      text: YouTube
+      href: https://www.youtube.com/@kabirumaitamakura6388
+    - icon: facebook
+      text: Facebook
+      href: https://www.facebook.com/kmkura
+---
+
+I'm an Associate Professor of Human Resource Management at Bahrain
+Polytechnic, with extensive teaching, research, administrative, and
+consulting experience. Before joining Bahrain Polytechnic, I was an
+Assistant Professor of Human Resource Management and Organizational
+Behavior at the UTB School of Business, Universiti Teknologi Brunei, and
+a Visiting Associate Professor (Reader) at Capital City University Kano,
+Nigeria.
+
+My academic career began at the Federal Polytechnic, Kaura Namoda,
+Nigeria, where I rose to Senior Lecturer and served as Director of the
+School of Remedial and Basic Studies. I received my Ph.D. in Human
+Resource Management from Universiti Utara Malaysia.
+
+I serve as a reviewer for journals including the *International Journal
+of Human Resource Management*, *Frontiers in Psychology* (Organizational
+Psychology), and *SAGE Open*.
+
+::: kk-stats
+**90+** publications · **1500+** citations · **15+** years of experience
+:::
+
+## Research interests
+
+::: kk-tags
+- Workplace deviance
+- Counterproductive work behavior
+- Organizational citizenship behavior
+- Job attitudes
+- Personality and individual differences
+- Leadership
+- Green workplace behavior
+- Safety performance
+- AI and the future of work
+:::
+
+## Featured papers
+
+::: featured
+[**The indirect effect of artificial intelligence awareness on
+counterproductive work behavior: A meta-analytic
+study**](https://doi.org/10.1177/10519815261492674)<br> Kura et al.,
+*Work* (2026)<br> A meta-analytic structural equation model of 45
+studies testing whether job insecurity and psychological contract breach
+explain why AI awareness relates to counterproductive work behavior.
+
+[**Linking green entrepreneurial orientation and green market orientation
+to firm sustainability performance: A three-level
+meta-analysis**](https://doi.org/10.1007/s43621-025-01755-z)<br> Kura &
+Raimi, *Discover Sustainability* (2025)<br> A three-level meta-analysis
+of how green entrepreneurial and green market orientations relate to
+firms' sustainability performance.
+[[Open access](https://doi.org/10.1007/s43621-025-01755-z)]{.featured-links}
+
+[**Linking human resource development practices to counterproductive
+work behavior: Does employee engagement
+matter?**](https://doi.org/10.1080/15228916.2019.1583974)<br> Kura,
+Shamsuddin, Umrani, & Salleh, *Journal of African Business* (2019)<br>
+Examines whether employee engagement explains the link between human
+resource development practices and counterproductive work behavior.
+:::
+
+[All publications →](publications.qmd)

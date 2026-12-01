@@ -1,0 +1,24 @@
+---
+title: "Publications"
+execute:
+  freeze: false
+---
+
+```{r}
+#| include: false
+source("bibtools.R")
+```
+
+My research examines workplace deviance, counterproductive work behavior,
+organizational citizenship behavior, leadership, green workplace behavior,
+and the effects of artificial intelligence on employees and work practices.
+Below is a list of my publications, grouped by year, with open access
+versions linked where available; [email me](mailto:kmkura@gmail.com) if
+anything is behind a paywall. For a complete and up-to-date list, see my
+[Google Scholar profile](https://scholar.google.com/citations?user=fqQj-c8AAAAJ&hl=en).
+
+```{r}
+#| echo: false
+#| output: asis
+render_by_year("publications.bib", csl = "apa.csl")
+```

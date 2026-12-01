@@ -1,0 +1,26 @@
+---
+title: "Teaching"
+---
+
+I teach human resource management, organizational behavior, and research
+methods at undergraduate and postgraduate level.
+
+::: {.talks}
+### Courses taught
+
+**International Human Resource Management**
+
+**Organizational Behavior**
+
+**Organizational and People Analytics**
+
+**Research Methodology**
+
+**Management Theory and Practice**
+
+### Student supervision
+
+**Undergraduate research projects** in Human Resource Management
+
+**Graduate theses** in Organizational Behavior and Workplace Dynamics
+:::

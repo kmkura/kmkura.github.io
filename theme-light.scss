@@ -1,0 +1,41 @@
+/*-- scss:defaults --*/
+
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif !default;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+
+// Green and gold, matching kmkura.github.io
+$primary:      #0E6B43;
+$body-color:   #24302A;
+$body-bg:      #ffffff;
+$link-color:   $primary;
+
+$headings-font-weight: 650;
+$headings-color: #0A3D2A;
+$navbar-bg: #0A3D2A;
+$navbar-fg: #ffffff;
+$navbar-hl: #F1DFAE;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+
+.navbar {
+  border-bottom: 3px solid #C9A23F;
+}
+
+.navbar .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.88);
+
+  &:hover,
+  &:focus {
+    color: #ffffff;
+  }
+
+  &.active {
+    color: #F1DFAE;
+  }
+}
+
+.nav-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}

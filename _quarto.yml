@@ -1,0 +1,64 @@
+project:
+  type: website
+  # GitHub Pages serves the site from the docs/ folder of the repository.
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+    - "!README.md"
+    - "!LICENSE-CONTENT.md"
+  resources:
+    - ORCID-iD_icon_BW_vector.svg
+    - .nojekyll
+
+website:
+  title: "Kabiru Maitama Kura, Ph.D."
+  description: "Academic homepage of Kabiru Maitama Kura, Associate Professor of Human Resource Management at Bahrain Polytechnic."
+  site-url: "https://kmkura.github.io"
+  open-graph: true
+  twitter-card:
+    card-style: summary
+  image: profile.jpg
+  favicon: profile.jpg
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: speaking.qmd
+        text: Speaking
+      - href: awards.qmd
+        text: Awards
+      - href: blog.qmd
+        text: Blog
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=fqQj-c8AAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: envelope
+        href: mailto:kmkura@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Kabiru Maitama Kura"
+    right: "Built with [Quarto](https://quarto.org) · design adapted from [Daniel S. Quintana](https://dsquintana.com)"
+  reader-mode: false
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    grid:
+      body-width: 900px
+
+execute:
+  freeze: auto

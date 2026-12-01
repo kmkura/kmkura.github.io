@@ -1,0 +1,27 @@
+---
+title: "Speaking"
+---
+
+I regularly present my research at international conferences and work
+with organizations on human resource management practice.
+
+::: {.talks}
+### Conference presentations
+
+**International conferences** on human resource management,
+organizational behavior, and workplace dynamics<br>
+Regular presenter
+
+### Workshops and symposia
+
+**Academic workshops and symposia**<br>
+Facilitator and participant
+
+### Consulting and training
+
+**Human resource management practice**<br>
+Consulting and training for organizations
+:::
+
+If you would like me to speak at your event, please
+[get in touch](mailto:kmkura@gmail.com).

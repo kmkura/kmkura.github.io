@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Kabiru Maitama Kura, Ph.D.</title>
+<link>https://kmkura.github.io/blog.html</link>
+<atom:link href="https://kmkura.github.io/blog.xml" rel="self" type="application/rss+xml"/>
+<description>Academic homepage of Kabiru Maitama Kura, Associate Professor of Human Resource Management at Bahrain Polytechnic.</description>
+<image>
+<url>https://kmkura.github.io/profile.jpg</url>
+<title>Kabiru Maitama Kura, Ph.D.</title>
+<link>https://kmkura.github.io/blog.html</link>
+<height>144</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 30 Nov 2026 21:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome to my blog</title>
+  <dc:creator>Kabiru Maitama Kura</dc:creator>
+  <link>https://kmkura.github.io/posts/welcome-to-my-blog/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Welcome to my blog. I will use this space to share short notes on my research and teaching, including:</p>
+<ul>
+<li><strong>Workplace behavior:</strong> new findings on counterproductive work behavior, organizational citizenship behavior, and green behavior at work.</li>
+<li><strong>Artificial intelligence and work:</strong> how employees respond when AI changes their jobs.</li>
+<li><strong>Research methods:</strong> practical notes on meta-analysis, structural equation modeling, and open science.</li>
+<li><strong>Teaching:</strong> ideas and resources for students of human resource management and organizational behavior.</li>
+</ul>
+<p>You can follow new posts through the <a href="../../blog.xml">RSS feed</a>, or connect with me on <a href="https://www.linkedin.com/in/km-kura/">LinkedIn</a>.</p>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <category>research</category>
+  <guid>https://kmkura.github.io/posts/welcome-to-my-blog/</guid>
+  <pubDate>Mon, 30 Nov 2026 21:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
