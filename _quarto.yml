@@ -45,7 +45,7 @@ website:
         aria-label: Email
   page-footer:
     left: "© 2026 Kabiru Maitama Kura"
-    right: "Built with [Quarto](https://quarto.org)"
+    right: "Built with [Quarto](https://quarto.org) · design adapted from [Daniel S. Quintana](https://dsquintana.com)"
   reader-mode: false
 
 format:
