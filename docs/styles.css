@@ -222,3 +222,24 @@ main h2 {
   font-size: 0.9em;
   margin: 0;
 }
+
+
+/* OSF logo from the Academicons font (SIL OFL 1.1) */
+@font-face {
+  font-family: "Academicons";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("fonts/academicons.woff") format("woff"),
+       url("fonts/academicons.ttf") format("truetype");
+}
+
+.about-link[href*="osf.io"]::before {
+  content: "\e9ef";
+  font-family: "Academicons";
+  font-weight: 400;
+  display: inline-block;
+  margin-right: 0.35em;
+  font-size: 1.05em;
+  vertical-align: -0.08em;
+}

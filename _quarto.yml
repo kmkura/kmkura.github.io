@@ -9,6 +9,8 @@ project:
     - "!LICENSE-CONTENT.md"
   resources:
     - ORCID-iD_icon_BW_vector.svg
+    - fonts/academicons.woff
+    - fonts/academicons.ttf
     - .nojekyll
 
 website:

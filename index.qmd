@@ -15,6 +15,8 @@ about:
     # No Bootstrap glyph for ORCID — styles.css draws the real mark via ::before.
     - text: ORCID
       href: https://orcid.org/0000-0001-7863-2604
+    - text: OSF
+      href: https://osf.io/s9aku/
     - icon: journal-text
       text: ResearchGate
       href: https://www.researchgate.net/profile/Kabiru-Kura
