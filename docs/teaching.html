@@ -195,6 +195,29 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<!-- Cookie notice: shown until the visitor clicks "OK, got it". -->
+<div id="kk-cookie" class="kk-cookie" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden="">
+  <p>
+    <i class="bi bi-cookie" aria-hidden="true"></i>
+    This website does not use tracking or advertising cookies. It only stores a few
+    settings in your browser, such as light or dark mode.
+    <a href="./privacy.html">Privacy Policy</a>
+  </p>
+  <button type="button" id="kk-cookie-ok">OK, got it</button>
+</div>
+<script>
+  (function () {
+    var box = document.getElementById('kk-cookie');
+    if (!box) return;
+    var seen = false;
+    try { seen = localStorage.getItem('kk-cookie-ok') === '1'; } catch (e) {}
+    if (!seen) { box.hidden = false; }
+    document.getElementById('kk-cookie-ok').addEventListener('click', function () {
+      try { localStorage.setItem('kk-cookie-ok', '1'); } catch (e) {}
+      box.hidden = true;
+    });
+  })();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -768,7 +791,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Kabiru Maitama Kura</p>
+<p>© 2026 Kabiru Maitama Kura · <a href=".\privacy.html">Privacy Policy</a></p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
