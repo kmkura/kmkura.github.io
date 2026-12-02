@@ -11,12 +11,13 @@ project:
     - ORCID-iD_icon_BW_vector.svg
     - fonts/academicons.woff
     - fonts/academicons.ttf
+    - CNAME
     - .nojekyll
 
 website:
   title: "Kabiru Maitama Kura, Ph.D."
   description: "Academic homepage of Kabiru Maitama Kura, Associate Professor of Human Resource Management at Bahrain Polytechnic."
-  site-url: "https://kmkura.github.io"
+  site-url: "https://kmkura.com"
   open-graph: true
   twitter-card:
     card-style: summary

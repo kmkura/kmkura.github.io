@@ -6,20 +6,20 @@
       version="2.0">
 <channel>
 <title>Kabiru Maitama Kura, Ph.D.</title>
-<link>https://kmkura.github.io/blog.html</link>
-<atom:link href="https://kmkura.github.io/blog.xml" rel="self" type="application/rss+xml"/>
+<link>https://kmkura.com/blog.html</link>
+<atom:link href="https://kmkura.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Academic homepage of Kabiru Maitama Kura, Associate Professor of Human Resource Management at Bahrain Polytechnic.</description>
 <image>
-<url>https://kmkura.github.io/profile.jpg</url>
+<url>https://kmkura.com/profile.jpg</url>
 <title>Kabiru Maitama Kura, Ph.D.</title>
-<link>https://kmkura.github.io/blog.html</link>
+<link>https://kmkura.com/blog.html</link>
 </image>
 <generator>quarto-1.5.57</generator>
 <lastBuildDate>Mon, 30 Nov 2026 21:00:00 GMT</lastBuildDate>
 <item>
   <title>Welcome to my blog</title>
   <dc:creator>Kabiru Maitama Kura</dc:creator>
-  <link>https://kmkura.github.io/posts/welcome-to-my-blog/</link>
+  <link>https://kmkura.com/posts/welcome-to-my-blog/</link>
   <description><![CDATA[ 
 
 
@@ -39,7 +39,7 @@
  ]]></description>
   <category>news</category>
   <category>research</category>
-  <guid>https://kmkura.github.io/posts/welcome-to-my-blog/</guid>
+  <guid>https://kmkura.com/posts/welcome-to-my-blog/</guid>
   <pubDate>Mon, 30 Nov 2026 21:00:00 GMT</pubDate>
 </item>
 </channel>
