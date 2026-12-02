@@ -1,0 +1,53 @@
+---
+title: "Privacy Policy"
+---
+
+*Last updated: December 2026*
+
+This is the personal academic website of Kabiru Maitama Kura, Ph.D. This
+page explains what information is collected when you visit it.
+
+## Cookies
+
+This website does **not** use cookies for tracking, analytics, or
+advertising.
+
+The site stores a few small settings in your browser's *local storage*
+so that it works the way you left it:
+
+- your choice of **light or dark mode**, if you use the switch in the menu bar;
+- whether you have dismissed the **cookie notice**, so it isn't shown again;
+- the **reader mode** setting, if you use it.
+
+These settings stay on your own device, are not sent to anyone, and you
+can remove them at any time by clearing your browser data.
+
+## Information collected
+
+- **No analytics:** this site does not use Google Analytics or any other
+  visitor-tracking service.
+- **No forms:** this site does not collect names, email addresses, or
+  other personal details. If you email me, your message is handled by my
+  normal email service.
+
+## Third-party services
+
+To work properly, this site relies on a few external services. They may
+receive technical information, such as your IP address and browser type,
+when your browser loads content from them:
+
+- **GitHub Pages** hosts this website. See the
+  [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- **Google Fonts** provides some of the fonts used on this site. See the
+  [Google Privacy Policy](https://policies.google.com/privacy).
+- **jsDelivr** and **cdnjs** (Cloudflare) provide supporting scripts on
+  some pages.
+
+Links to other websites (for example Google Scholar, ORCID, OSF,
+ResearchGate, LinkedIn, YouTube, and journal publishers) are governed by
+those websites' own privacy policies.
+
+## Contact
+
+If you have any questions about this policy, please email
+[kmkura@gmail.com](mailto:kmkura@gmail.com).

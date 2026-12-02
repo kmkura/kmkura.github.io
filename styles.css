@@ -223,8 +223,8 @@ main h2 {
   margin: 0;
 }
 
-
-/* OSF logo from the Academicons font (SIL OFL 1.1) */
+/* OSF has no Bootstrap Icons glyph either, so draw the OSF logo from the
+   Academicons font (SIL OFL 1.1) – fonts/academicons.woff. */
 @font-face {
   font-family: "Academicons";
   font-style: normal;
@@ -242,4 +242,66 @@ main h2 {
   margin-right: 0.35em;
   font-size: 1.05em;
   vertical-align: -0.08em;
+}
+
+/* ---- Cookie notice ---- */
+.kk-cookie {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 2000;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #0A3D2A;
+  color: #E6F1EA;
+  border-top: 3px solid #C9A23F;
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  font-size: 0.9rem;
+}
+
+.kk-cookie[hidden] {
+  display: none;
+}
+
+.kk-cookie p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.kk-cookie .bi {
+  color: #C9A23F;
+  margin-right: 0.3rem;
+}
+
+.kk-cookie a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.kk-cookie button {
+  flex-shrink: 0;
+  background: #C9A23F;
+  color: #072A1D;
+  border: 0;
+  border-radius: 8px;
+  padding: 0.55rem 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kk-cookie button:hover {
+  background: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .kk-cookie {
+    flex-direction: column;
+    text-align: center;
+  }
 }

@@ -48,7 +48,7 @@ website:
         href: mailto:kmkura@gmail.com
         aria-label: Email
   page-footer:
-    left: "© 2026 Kabiru Maitama Kura"
+    left: "© 2026 Kabiru Maitama Kura · [Privacy Policy](/privacy.html)"
     right: "Built with [Quarto](https://quarto.org)"
   reader-mode: false
 
@@ -58,6 +58,7 @@ format:
       light: [cosmo, theme-light.scss]
       dark: [darkly, theme-dark.scss]
     css: styles.css
+    include-after-body: cookie-notice.html
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
