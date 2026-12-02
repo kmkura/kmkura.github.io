@@ -24,6 +24,7 @@ website:
   image: profile.jpg
   favicon: profile.jpg
   navbar:
+    title: "Organizational Scientist"
     left:
       - href: index.qmd
         text: Home
